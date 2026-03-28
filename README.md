@@ -1,4 +1,4 @@
-# PolyShell Pre-Write Validation Patch — Magento 2.4.4 / PHP 7.4
+# PolyShell Pre-Write Validation Patch Magento 2.4.4 / PHP 7.4
 
 A temporary, non-Composer patch that adds pre-write filename extension validation to Magento's `ImageProcessor.php`, blocking the PolyShell webshell upload exploit on environments where the official Composer-based fix cannot be applied.
 
